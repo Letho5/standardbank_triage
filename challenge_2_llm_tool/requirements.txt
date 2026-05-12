@@ -8,4 +8,8 @@
 # Or any other LLM provider of their choice
 
 # Base requirements
+anthropic>=0.18.0
 python-dotenv>=1.0.0
+rich>=13.0.0
+
+
